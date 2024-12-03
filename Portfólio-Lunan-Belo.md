@@ -9,8 +9,11 @@ A estrutura do site é simples e funcional, com seções bem definidas que facil
 ## Estética e Escolhas Visuais
 
 Optei por uma paleta de cores neutras, que dá destaque ao conteúdo sem distrações. A tipografia foi cuidadosamente escolhida para reforçar o profissionalismo e a legibilidade, enquanto os espaços em branco criam um equilíbrio visual agradável. Cada detalhe do design foi pensado para transmitir uma sensação de clareza e acolhimento.
+
+Moodboard:
 ![moodboard](https://i.postimg.cc/28YCs5sK/moodboard.png)
 
+Paleta de Cores:
 ![paleta](https://i.postimg.cc/DzRTBfQ5/paleta-cores.png)
 
 ## Conclusão
